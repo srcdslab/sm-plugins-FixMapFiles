@@ -17,7 +17,7 @@ public Plugin myinfo =
 	name = "Maps files fixer",
 	author = ".Rushaway",
 	description = "Downloads fixed files for multiples map",
-	version = "1.2.2",
+	version = "1.2.3",
 	url = ""
 };
 
